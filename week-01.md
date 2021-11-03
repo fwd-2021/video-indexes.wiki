@@ -9,6 +9,16 @@ August 23, 2021 -
 
 00:06:59 Course Policies Overview
 
+00:11:49 Course Outcomes Overview
+
+00:19:46 Course Objectives Overview
+
+00:20:09 Editing the Course Objectives Section
+
+00:22:28 Course Objectives Overview cont.
+
+00:24:55 Course Books Overview
+
 
 August 25, 2021 - 
 [YouTube Video Link](https://youtu.be/PNkmNVyLrEY)
