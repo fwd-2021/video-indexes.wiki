@@ -20,6 +20,7 @@ August 23, 2021 -
 00:24:55 Course Books Overview
 
 
+
 August 25, 2021 - 
 [YouTube Video Link](https://youtu.be/PNkmNVyLrEY)
 
