@@ -19,7 +19,9 @@
 
 00:24:55 Course Books Overview
 
-August 25, 2021 - 
-[YouTube Video Link](https://youtu.be/PNkmNVyLrEY)
+***
+
+### August 25, 2021 - 
+### [YouTube Video Link](https://youtu.be/PNkmNVyLrEY)
 
 00:00:00 Introductory chit-chat
