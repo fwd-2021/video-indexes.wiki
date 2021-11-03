@@ -1,5 +1,5 @@
-August 23, 2021 - 
-[YouTube Video Link](https://youtu.be/tc2em_cn0oQ)
+### August 23, 2021 - 
+### [YouTube Video Link](https://youtu.be/tc2em_cn0oQ)
 
 00:00:00 Introductory chit-chat
 
@@ -18,8 +18,6 @@ August 23, 2021 -
 00:22:28 Course Objectives Overview cont.
 
 00:24:55 Course Books Overview
-
-
 
 August 25, 2021 - 
 [YouTube Video Link](https://youtu.be/PNkmNVyLrEY)
