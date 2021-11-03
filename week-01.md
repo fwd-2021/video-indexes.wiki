@@ -25,7 +25,21 @@ August 23, 2021 -
 
 00:45:44 Attendance and Participation Overview
 
+00:51:25 Class Meeting Expectations and Etiquette Overview
 
+00:56:59 Assignment Submission Overview
+
+00:57:55 Late Work Overview
+
+00:58:47 Grading Policy Overview
+
+00:59:28 Grading Criteria Overview
+
+01:01:16 Technology Policy Overview
+
+01:03:44 Academic Integrity Overview
+
+01:05:41 Instructor Information and Contact
 
 ***
 
