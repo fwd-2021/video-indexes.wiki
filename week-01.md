@@ -47,3 +47,13 @@ August 25, 2021 -
 [YouTube Video Link](https://youtu.be/PNkmNVyLrEY)
 
 00:00:00 Introductory chit-chat
+
+00:00:33 Basecamp Introduction (Brief) 
+
+00:02:43 Class Calendar Overview 
+
+00:13:00 Instructor Information and Contact
+
+00:15:00 Basecamp Threads Set-Up
+
+00:19:48 Setting up a Developer Environment 
