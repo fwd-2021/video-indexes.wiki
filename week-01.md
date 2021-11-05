@@ -57,3 +57,17 @@ August 25, 2021 -
 00:15:00 Basecamp Threads Set-Up
 
 00:19:48 Setting up a Developer Environment 
+
+00:26:50 Discussing xHTML, CSS, Javascript
+
+00:30:56 Setting up a Developer Environment (setup.md)
+
+00:31:01 Discussing Browsers
+
+00:33:11 Discussing Atom
+
+00:34:53 Discussing Git and Command Line
+
+00:48:10 Discussing Node.js
+
+00:51:58 Discussing http-server, demo
