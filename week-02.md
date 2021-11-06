@@ -19,6 +19,13 @@ August 30, 2021 -
 
 00:42:53 Discussing the web’s languages 
 
+00:46:28 Discussing Git initialization and repos 
+
+00:58:16 Creating and writing HTML file 
+
+01:02:29 Commiting to git and using the HTML validator 
+
+01:08:52 Discussing git commits
 
 September 01, 2021 - 
 [YouTube Video Link](https://youtu.be/rC9xszvXuEU)
