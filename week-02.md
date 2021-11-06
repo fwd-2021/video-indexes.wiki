@@ -27,6 +27,8 @@ August 30, 2021 -
 
 01:08:52 Discussing git commits
 
+***
+
 September 01, 2021 - 
 [YouTube Video Link](https://youtu.be/rC9xszvXuEU)
 
