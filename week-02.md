@@ -33,3 +33,13 @@ September 01, 2021 -
 [YouTube Video Link](https://youtu.be/rC9xszvXuEU)
 
 00:00:00 Introductory chit-chat
+
+00:00:15 Discussing class grading system 
+
+00:02:37 Class Agenda Overview
+
+00:03:45 Introducing the 1st Production Problem (Walkthrough)
+
+00:17:14 Checking for SSH Keys
+
+00:18:15 Introducing the 1st Production Problem (Walkthrough) cont.
