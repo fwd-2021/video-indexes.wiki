@@ -43,3 +43,5 @@ September 01, 2021 -
 00:17:14 Checking for SSH Keys
 
 00:18:15 Introducing the 1st Production Problem (Walkthrough) cont.
+
+00:46:15 HTML, CSS, and JS speed run
