@@ -40,3 +40,5 @@ September 15, 2021 -
 [YouTube Video Link](https://youtu.be/WtuSqK2-kpE)
 
 00:00:00 Introductory chit-chat
+
+00:00:36 Class Agenda Overview
