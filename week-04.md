@@ -41,4 +41,12 @@ September 15, 2021 -
 
 00:00:00 Introductory chit-chat
 
-00:00:36 Class Agenda Overview
+00:00:36 Class Agenda Overview, Project 01 deadlines
+
+00:05:49 Discussing HTML structures
+
+00:06:49 Discussing Landmark IDs
+
+00:10:20 Discussing what semantic means, classes and IDs
+
+00:18:43 Discussing linting 
