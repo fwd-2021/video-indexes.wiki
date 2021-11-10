@@ -11,4 +11,7 @@ September 22, 2021 -
 
 00:04:02 Reviewing organizational Git/file-systems
 
-00:38:10 Discussing git branches 
+00:38:10 Discussing git branches
+
+00:52:22 Introducing CSS
+
