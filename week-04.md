@@ -35,6 +35,7 @@ September 13, 2021 -
 
 00:54:53 Working with micro-formats 
 
+***
 
 September 15, 2021 - 
 [YouTube Video Link](https://youtu.be/WtuSqK2-kpE)
