@@ -49,4 +49,8 @@ September 15, 2021 -
 
 00:10:20 Discussing what semantic means, classes and IDs
 
-00:18:43 Discussing linting 
+00:18:43 Discussing linting, using the linter (demos)
+
+01:00:05 Troubleshooting linter installation 
+
+01:03:31 Resume markup, nested lists
