@@ -1,4 +1,4 @@
-September 20, 2021 - No class. Stolley finishing comments on Project One drafts.
+September 13, 2021 - No class. Stolley finishing comments on Project One drafts.
 
 September 15, 2021 - 
 [YouTube Video Link](https://youtu.be/QM-49mY6zgI)
