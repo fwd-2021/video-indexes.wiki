@@ -1,9 +1,8 @@
-September 13, 2021 - 
-[YouTube Video Link](https://youtu.be/Ji8LA3aiNkw)
+September 20, 2021 - No Class. Stolley finishing comments on Project One drafts.
 
-00:00:00 Introductory chit-chat
+***
 
 September 15, 2021 - 
-[YouTube Video Link](https://youtu.be/WtuSqK2-kpE)
+[YouTube Video Link](https://youtu.be/QM-49mY6zgI)
 
 00:00:00 Introductory chit-chat
